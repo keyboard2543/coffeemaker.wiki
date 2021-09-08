@@ -26,3 +26,6 @@ Test failed: 6, passed: 20 of 26 tests
 | TC_023 | testAddNegativeSugar | failed |
 | TC_024 | testAddInvalidSugar | failed |
 | TC_025 | testAddZeroInventory | passed |
+| TC_026 | testNotEnoughIngredient | passed |
+| TC_027 | testPurchaseNullRecipe | passed |
+| TC_028 | testPurchaseNotEnoughMoney | passed |
