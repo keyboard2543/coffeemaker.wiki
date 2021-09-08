@@ -1,4 +1,4 @@
-Test failed: 6, passed: 20 of 26 tests
+Test failed: 6, passed: 23 of 29 tests
 | Test Case ID | Test Case | Test Result
 | --- | ----------- | --- |
 | TC_001 | testRecipeException | passed |
@@ -9,23 +9,24 @@ Test failed: 6, passed: 20 of 26 tests
 | TC_006 | testNotToAddMoreRecipe | failed |
 | TC_007 | testExceededAddRecipe | failed |
 | TC_008 | testDuplicatedAddRecipe | passed |
-| TC_009 | testEditDoesNotExistRecipe| passed |
-| TC_010 | testDeleteRecipe | failed |
-| TC_011 | testDeleteDoesNotExistRecipe | passed |
-| TC_012 | testCheckInventory | passed |
-| TC_013 | testAddValidChocolate | passed |
-| TC_014 | testAddNegativeChocolate | passed |
-| TC_015 | testAddInvalidChocolate | passed |
-| TC_016 | testAddValidCoffee | passed |
-| TC_017 | testAddNegativeCoffee | passed |
-| TC_018 | testAddInvalidCoffee | passed |
-| TC_019 | testAddValidMilk | passed |
-| TC_020 | testAddNegativeMilk | passed |
-| TC_021 | testAddInvalidMilk | passed |
-| TC_022 | testAddValidSugar | passed |
-| TC_023 | testAddNegativeSugar | failed |
-| TC_024 | testAddInvalidSugar | failed |
-| TC_025 | testAddZeroInventory | passed |
-| TC_026 | testNotEnoughIngredient | passed |
-| TC_027 | testPurchaseNullRecipe | passed |
-| TC_028 | testPurchaseNotEnoughMoney | passed |
+| TC_009 | testEditRecipe | passed |
+| TC_010 | testEditDoesNotExistRecipe| passed |
+| TC_011 | testDeleteRecipe | failed |
+| TC_012 | testDeleteDoesNotExistRecipe | passed |
+| TC_013 | testCheckInventory | passed |
+| TC_014 | testAddValidChocolate | passed |
+| TC_015 | testAddNegativeChocolate | passed |
+| TC_016 | testAddInvalidChocolate | passed |
+| TC_017 | testAddValidCoffee | passed |
+| TC_018 | testAddNegativeCoffee | passed |
+| TC_019 | testAddInvalidCoffee | passed |
+| TC_020 | testAddValidMilk | passed |
+| TC_021 | testAddNegativeMilk | passed |
+| TC_022 | testAddInvalidMilk | passed |
+| TC_023 | testAddValidSugar | passed |
+| TC_024 | testAddNegativeSugar | failed |
+| TC_025 | testAddInvalidSugar | failed |
+| TC_026 | testAddZeroInventory | passed |
+| TC_027 | testNotEnoughIngredient | passed |
+| TC_028 | testPurchaseNullRecipe | passed |
+| TC_029 | testPurchaseNotEnoughMoney | passed |
