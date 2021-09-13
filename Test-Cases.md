@@ -1,32 +1,32 @@
 Test failed: 6, passed: 23 of 29 tests
-| Test Case ID | Test Case | Test Result
-| --- | ----------- | --- |
-| TC_001 | testRecipeException | passed |
-| TC_002 | testAddInventory | passed |
-| TC_003 | testAddInventoryException | passed |
-| TC_004 | testMakeCoffee | passed |
-| TC_005 | testCutDownInventoryToMakeCoffee | failed |
-| TC_006 | testNotToAddMoreRecipe | failed |
-| TC_007 | testExceededAddRecipe | failed |
-| TC_008 | testDuplicatedAddRecipe | passed |
-| TC_009 | testEditRecipe | passed |
-| TC_010 | testEditDoesNotExistRecipe| passed |
-| TC_011 | testDeleteRecipe | failed |
-| TC_012 | testDeleteDoesNotExistRecipe | passed |
-| TC_013 | testCheckInventory | passed |
-| TC_014 | testAddValidChocolate | passed |
-| TC_015 | testAddNegativeChocolate | passed |
-| TC_016 | testAddInvalidChocolate | passed |
-| TC_017 | testAddValidCoffee | passed |
-| TC_018 | testAddNegativeCoffee | passed |
-| TC_019 | testAddInvalidCoffee | passed |
-| TC_020 | testAddValidMilk | passed |
-| TC_021 | testAddNegativeMilk | passed |
-| TC_022 | testAddInvalidMilk | passed |
-| TC_023 | testAddValidSugar | passed |
-| TC_024 | testAddNegativeSugar | failed |
-| TC_025 | testAddInvalidSugar | failed |
-| TC_026 | testAddZeroInventory | passed |
-| TC_027 | testNotEnoughIngredient | passed |
-| TC_028 | testPurchaseNullRecipe | passed |
-| TC_029 | testPurchaseNotEnoughMoney | passed |
+| Test Case ID | Test Case                        | Description                                                                                                                                                                              | Test Result |
+| ------------ | -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| TC_001       | testRecipeException              | Recipe is invalid, It must throw RecipeException.                                                                                                                                        | passed      |
+| TC_002       | testAddInventory                 | Given a coffee maker with the default inventory When we add inventory with well-formed quantities Then we do not get an exception trying to read the inventory quantities.               | passed      |
+| TC_003       | testAddInventoryException        | Given a coffee maker with the default inventory When we add inventory with malformed quantities (i.e., a negative quantity and a non-numeric string) Then we get an inventory exception. | passed      |
+| TC_004       | testMakeCoffee                   | Given a coffee maker with one valid recipe When we make coffee, selecting the valid recipe and paying more than the coffee costs Then we get the correct change back.                    | passed      |
+| TC_005       | testCutDownInventoryToMakeCoffee | With default inventory given, We are going to make a coffee with 120 paid, And inventory must have been used correctly.                                                                  | failed      |
+| TC_006       | testNotToAddMoreRecipe           | There are 5 valid coffee recipes. The CoffeeMaker must not be able to add if they are already 3 recipes.                                                                                 | failed      |
+| TC_007       | testExceededAddRecipe            | There are 5 valid coffee recipes. The CoffeeMaker must not add if they are already 3 recipes.                                                                                            | failed      |
+| TC_008       | testDuplicatedAddRecipe          | There are recipes. CoffeeMaker must not add duplicate recipes.                                                                                                                           | passed      |
+| TC_009       | testEditRecipe                   | Test recipe replacement(edit) in CoffeeMaker.                                                                                                                                            | passed      |
+| TC_010       | testEditDoesNotExistRecipe       | DNE editing must give null and no error.                                                                                                                                                 | passed      |
+| TC_011       | testDeleteRecipe                 | The recipe must be a null after being deleted or does not exist.                                                                                                                         | failed      |
+| TC_012       | testDeleteDoesNotExistRecipe     | DNE deletion must give null and no error.                                                                                                                                                | passed      |
+| TC_013       | testCheckInventory               | DNE deletion must give null and no error.                                                                                                                                                | passed      |
+| TC_014       | testAddValidChocolate            | Add positive integer amount of Chocolate.                                                                                                                                                | passed      |
+| TC_015       | testAddNegativeChocolate         | Add negative integer amount of Chocolate.                                                                                                                                                | passed      |
+| TC_016       | testAddInvalidChocolate          | Add [String] amount of Chocolate.                                                                                                                                                        | passed      |
+| TC_017       | testAddValidCoffee               | Add positive integer amount of Coffee.                                                                                                                                                   | passed      |
+| TC_018       | testAddNegativeCoffee            | Add negative integer amount of Coffee.                                                                                                                                                   | passed      |
+| TC_019       | testAddInvalidCoffee             | Add [String] amount of Coffee.                                                                                                                                                           | passed      |
+| TC_020       | testAddValidMilk                 | Add positive integer amount of Milk.                                                                                                                                                     | passed      |
+| TC_021       | testAddNegativeMilk              | Add negative integer amount of Milk.                                                                                                                                                     | passed      |
+| TC_022       | testAddInvalidMilk               | Add [String] amount of Milk.                                                                                                                                                             | passed      |
+| TC_023       | testAddValidSugar                | Add positive integer amount of Sugar.                                                                                                                                                    | passed      |
+| TC_024       | testAddNegativeSugar             | Add negative integer amount of Sugar.                                                                                                                                                    | failed      |
+| TC_025       | testAddInvalidSugar              | Add [String] amount of Sugar.                                                                                                                                                            | failed      |
+| TC_026       | testAddZeroInventory             | Add valid(0) for all inventories must not throw exceptions.                                                                                                                              | passed      |
+| TC_027       | testNotEnoughIngredient          | Cannot making a coffer since the ingredients are not enough. Therefore, return a change instead.                                                                                         | passed      |
+| TC_028       | testPurchaseNullRecipe           | We are going to purchase a null recipe Therefore, return a change instead.                                                                                                               | passed      |
+| TC_029       | testPurchaseNotEnoughMoney       | We are going to purchase with not enough money Therefore, return a change instead.                                                                                                       | passed      |
